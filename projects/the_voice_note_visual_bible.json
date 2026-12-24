@@ -1,0 +1,70 @@
+{
+  "global_style": {
+    "genre": "Family Commercial / Slice-of-Life Drama",
+    "realism": "Grounded naturalism with a warm, emotionally elevated commercial sheen. Naturalistic performances combined with stylized, flattering golden-hour lighting.",
+    "art_direction": "Authentic, lived-in Indian suburban courtyard. Fusion of traditional brass/wood elements with modern smartphone integration.",
+    "palette": "Earthy terracotta, warm brick reds, sun-drenched ochres, accented by deep Cadbury royal purples and warm mustard yellows in wardrobe.",
+    "lighting_philosophy": "Golden-hour naturalism. Soft, directional afternoon sunlight creating natural rim-lighting and gentle falloff, evoking emotional warmth and safety.",
+    "texture": "Tactile and organic—rough wooden grain of the swing, crisp paper of the smartphone screen, polished metal of jewelry, smooth glossy finish of milk chocolate.",
+    "contrast": "Medium-low contrast. Soft shadows, lifted blacks, and warm highlights to maintain an inviting, cozy atmosphere.",
+    "lens_language": "Anamorphic or high-end spherical primes (35mm, 50mm, 85mm) to create a gentle, cinematic falloff. Shallow depth of field used to isolate characters from background distractions.",
+    "framing_rules": "Eye-level medium and close-up shots to foster direct emotional empathy. Dynamic two-shots that transition smoothly into intimate close-ups.",
+    "aspect_ratio_suggestions": "2.39:1 cinematic scope for rich environmental context, or 1.85:1 for digital-first family-focused advertising.",
+    "continuity": "Consistent golden-hour sun angle across all courtyard shots; meticulous matching of wardrobe, prop placement (smartphones, apple peeling, chocolate bars), and emotional trajectory."
+  },
+  "characters": [
+    {
+      "name": "Sunita",
+      "script_facts": "Age 48. Middle-aged mother. Suburban homemaker. Tries to record an English voice note. Prestiges about her accent, self-conscious, deeply affectionate.",
+      "proposed_assumptions": "Warm brown skin with golden undertones, expressive round eyes, neatly parted hair with subtle silver streaks, soft smile lines around eyes and mouth.",
+      "wardrobe": " Mustard yellow cotton-silk sari or breathable ethnic kurti with delicate hand embroidery.",
+      "accessories": "Subtle gold jhumkas (earrings), simple glass bangles, wedding bindi.",
+      "posture": "Initially stiff and anxious while attempting English, relaxing into an open, expressive posture once speaking from the heart.",
+      "gesture_vocabulary": "Theatrical hand gestures while forcing English words; touching her forehead when frustrated; open, embracing hand movements when speaking in Hindi.",
+      "emotional_baseline": "Anxious to please, deeply loving, self-deprecating yet quick to laugh.",
+      "identity_anchors": "Expressive eyes, earnest voice inflection, mustard yellow attire."
+    },
+    {
+      "name": "Radha",
+      "script_facts": "Age 42. Sunita's younger sister. Grounded, observant, resourceful.",
+      "proposed_assumptions": "Warm olive-brown skin tone, composed demeanor, dark hair tied back loosely.",
+      "wardrobe": "Cozy, textured knit cardigan over an everyday casual salwar kameez.",
+      "accessories": "Minimalist silver ring, simple stud earrings.",
+      "posture": "Relaxed and grounded; sits comfortably beside Sunita with poised, steady movements.",
+      "gesture_vocabulary": "Calm, deliberate actions (peeling apples, reaching into pockets with quiet assurance).",
+      "emotional_baseline": "Serene, empathetic, playfully teasing.",
+      "identity_anchors": "Knitted cardigan, calming smile, the Cadbury chocolate bar in her pocket."
+    }
+  ],
+  "environments": [
+    {
+      "name": "Sunny Courtyard",
+      "script_facts": "Traditional Indian courtyard with a wooden swing. Sunlit, warm brick tones, domestic ambiance.",
+      "proposed_assumptions": "Terracotta tiled floor, exposed weathered brick walls, potted green ferns and flowering plants softening the corners, weathered teak wood hanging swing with thick jute ropes.",
+      "time_of_day": "Late afternoon / golden hour.",
+      "weather": "Clear, bright, warm sunlight.",
+      "lighting": "Warm side-key sunlight with natural bounce off light-colored courtyard walls.",
+      "spatial_continuity": "Swing remains consistently positioned against the background brick wall; fruit peeling station with a small steel bowl and knife stays fixed next to Radha."
+    }
+  ],
+  "products": [
+    {
+      "name": "Cadbury Dairy Milk Bar",
+      "script_facts": "Pulls from cardigan pocket, peels purple foil, cleanly snaps off a chunky piece, featured in final packshot on royal purple backdrop.",
+      "proposed_assumptions": "Standard 100g Cadbury Dairy Milk purple wrapper with gold lettering, classic Dairy Milk chunk grid pattern inside.",
+      "logo_placement": "Prominently displayed on the outer wrapper and centered on the final 3D packshot render.",
+      "scale": "Natural scale in hand; heroic scale during final macro packshot."
+    }
+  ],
+  "continuity_rules": [
+    "Maintain exact continuity of the smartphone model and screen interface (messaging app voice recording UI) across Scene 1 and Scene 4.",
+    "Ensure the apple peeling progress (half-peeled apple and knife position) matches seamlessly between cuts in Scene 2 and 3."
+  ],
+  "assumptions_to_review": [
+    "Exact architectural details of the courtyard (terracotta vs. stone floor).",
+    "Specific smartphone model used by Sunita."
+  ],
+  "open_questions": [
+    "Are there any specific regional design motifs required for the courtyard to appeal to a pan-Indian audience?"
+  ]
+}

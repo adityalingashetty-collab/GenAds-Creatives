@@ -1,0 +1,129 @@
+{
+  "visual_bible": {
+    "global_style": {
+      "genre": "Cinematic slice-of-life advertising commercial",
+      "realism": "High-end naturalistic domestic drama with rich texture, authentic skin imperfections, and tangible atmospheric weight.",
+      "art_direction": "Modern urban minimalist apartment with lived-in warmth, contrasting cold digital workstation zones with welcoming kitchen spaces.",
+      "palette": "Desaturated teal and cool blue workstation wash transitioning into rich warm domestic ochres, amber residential lighting, and deep signature Cadbury Purples.",
+      "lighting_phosphor_and_philosophy": "Mixed-temperature lighting; stark blue-white monitor glow contrasts with soft, warm 3200K interior lamps and crisp, clean LED refrigerator cavity illumination.",
+      "texture": "Tactile surfaces: raw linen fabric, matte metallic laptop chassis, brushed stainless steel refrigerator, glossy chocolate foil, and natural skin pores.",
+      "contrast": "Medium-high contrast in Scene 1 for high stress, softening to gentle, low-contrast warmth in Scenes 2 and 3, culminating in high-key polished product packshot contrast.",
+      "lens_language": "Cooke Anorphic/i Full Frame Plus paired with ARRI Alexa Mini LF. Wide apertures yielding shallow depth of field (f/1.8 to f/2.8) to isolate character emotion and product texture.",
+      "framing_rules": "Vertical 9:16 composition. Subjects dynamically balanced via rule of thirds, with leading lines guiding the eye from peripheral screen fatigue to central product redemption.",
+      "aspect_ratio": "9:16",
+      "continuity": "Maintain consistent screen geography between workstation and refrigerator; match eyelines and directional movement across cuts; preserve accurate condensation states on the chilled product."
+    },
+    "characters": [
+      {
+        "character_name": "The Woman (Remote Worker)",
+        "script_facts": "Late 20s, overworked remote professional, experiences high stress, wears a comfortable oversized linen shirt.",
+        "proposed_assumptions": "Warm hazel eyes, soft brown wavy shoulder-length hair tied in a loose messy bun, oval face shape with natural skin texture, subtle dark circles under eyes in Scene 1 indicating fatigue, neutral minimal makeup.",
+        "wardrobe": "Oversized beige/stone linen button-down shirt with rolled-up sleeves.",
+        "accessories": "None visible in Scene 1; subtle stud earrings.",
+        "posture_and_gesture": "Slouched, shoulders raised, tense jaw, rubbing temples, pushing laptop away, transitioning to relaxed dropped shoulders and genuine smile.",
+        "emotional_baseline": "Anxious and fatigued, transitioning to peaceful relief.",
+        "identity_anchors": "Tired eyes rubbing temples; comfortable oversized linen shirt."
+      },
+      {
+        "character_name": "The Partner",
+        "script_facts": "Appears mid-commercial to offer the chocolate bar, calm and affectionate demeanor, wears a casual cotton t-shirt.",
+        "proposed_assumptions": "Late 20s, friendly and approachable expression, neatly trimmed short dark hair, clean-shaven.",
+        "wardrobe": "Charcoal grey crew-neck casual cotton t-shirt.",
+        "accessories": "Simple minimalist silver wedding band on left ring finger.",
+        "posture_and_gesture": "Unhurried, deliberate movements; smooth reach into the fridge; gentle, reassuring eye contact and nod.",
+        "emotional_baseline": "Calm, supportive, attentive.",
+        "identity_anchors": "Charcoal cotton t-shirt; deliberate, caring hand placing the chilled chocolate bar."
+      }
+    ],
+    "environments": [
+      {
+        "environment_name": "Home Workstation & Open Kitchen",
+        "script_facts": "Modern, warm urban apartment kitchen featuring a sleek stainless steel refrigerator filled with fresh produce and bright condiments.",
+        "proposed_assumptions": "Open-plan apartment with exposed brick or neutral plaster walls, matte black kitchen fixtures, warm wooden countertops, and subtle background bokeh of indoor plants.",
+        "time_of_day": "Late evening / twilight transitioning into golden hour warmth.",
+        "weather": "Indoors, distant urban night ambient visible through uncurtained windows.",
+        "lighting": "Cool blue spill from laptop monitor; warm overhead pendant lamps; bright internal LED strip lighting inside the refrigerator.",
+        "spatial_continuity": "Workstation is positioned immediately stage-left of the open-plan kitchen counter, with the refrigerator located 6 feet away in direct sightline."
+      }
+    ],
+    "products": [
+      {
+        "product_name": "Cadbury Dairy Milk Family Pack",
+        "script_facts": "Chilled chocolate bar stored in the refrigerator door, wrapped in iconic purple foil/paper, retrieved by the partner and consumed.",
+        "packaging_geometry": "Standard rectangular family-pack slab bar with crisp folded ends and glossy paper/foil tactile finish.",
+        "colours": "Cadbury Purple (#501249) primary background with crisp gold and white typography and the classic Dairy Milk milk splash graphic.",
+        "material": "Glossy paper-backed foil wrapper covered in realistic moisture condensation droplets.",
+        "logo_placement_and_scale": "Centered boldly across the upper-middle third of the wrapper face, perfectly legible and unobstructed in all product shots."
+      }
+    ],
+    "continuity_rules": [
+      "Keep the laptop in the background of early shots to establish context.",
+      "Maintain consistent lighting temperature inside the refrigerator across cuts.",
+      "Ensure the chocolate wrapper is always clearly branded.",
+      "Condensation droplets on the chocolate wrapper must match continuity from fridge shelf to hand."
+    ],
+    "assumptions_to_review": [
+      "Specific facial features and hair styling for the woman and partner.",
+      "Exact wall color and interior decor style of the urban apartment kitchen.",
+      "Presence of wedding band on the partner."
+    ],
+    "open_questions": [
+      "Are there specific delivery app logos required for the [Delivery App Placeholder] in Scene 4?",
+      "Should the on-screen text match a specific brand font guideline outside of standard commercial typography?"
+    ]
+  },
+  "scene_analysis": [
+    {
+      "scene_id": 1,
+      "timecode": "0:00-0:07",
+      "visible_subjects": "The woman sitting at her home workstation in front of a glowing laptop.",
+      "action_frozen_at_best_frame": "Woman's fingers pressed to her temples, eyes tightly shut in a wince of exhaustion as cool blue screen light illuminates the left side of her face.",
+      "emotional_beat": "Peak work-from-home burnout and acute frustration.",
+      "shot_size": "Medium Close-Up",
+      "camera_angle_and_height": "Eye-level, slightly off-axis",
+      "composition": "Subject framed slightly to the right, glowing screen light on left cheek, blurred kitchen background.",
+      "lighting": "Cool monitor wash contrasting with warm background ambient light.",
+      "props": "Laptop displaying dense spreadsheets, coffee mug, desk lamp.",
+      "continuity": "Establish laptop position and cool-to-warm lighting contrast."
+    },
+    {
+      "scene_id": 2,
+      "timecode": "0:07-0:15",
+      "visible_subjects": "The partner's hand opening the stainless steel refrigerator and retrieving the purple Cadbury Dairy Milk bar.",
+      "action_frozen_at_best_frame": "Partner's hand cleanly plucking the chilled purple chocolate bar from the refrigerator door shelf, illuminated by bright internal LEDs.",
+      "emotional_beat": "Quiet anticipation and thoughtful domestic intervention.",
+      "shot_size": "Medium Shot",
+      "camera_angle_and_height": "Slight low angle, looking toward fridge door",
+      "composition": "Fridge door opening reveals the purple pack clearly in center frame.",
+      "lighting": "Bright interior fridge LED illuminating the product cleanly with specular highlights.",
+      "props": "Stainless steel refrigerator, fresh produce, condiment bottles, Cadbury Dairy Milk bar.",
+      "continuity": "Match hand movement and ensure wrapper branding faces camera."
+    },
+    {
+      "scene_id": 3,
+      "timecode": "0:15-0:23",
+      "visible_subjects": "The woman at the kitchen counter receiving and tasting the chocolate bar.",
+      "action_frozen_at_best_frame": "Woman's eyes gently closing in contentment as she takes a soft bite of the chocolate bar, facial muscles visibly relaxing.",
+      "emotional_beat": "Instant emotional release, comfort, and sensory satisfaction.",
+      "shot_size": "Tight Close-Up",
+      "camera_angle_and_height": "Eye-level, locked-off",
+      "composition": "Centered face with chocolate bar entering lower frame.",
+      "lighting": "Warm golden hour home lighting catching facial features and wrapper condensation.",
+      "props": "Cadbury Dairy Milk bar with open wrapper.",
+      "continuity": "Maintain skin moisture, expression transition, and wrapper tear state."
+    },
+    {
+      "scene_id": 4,
+      "timecode": "0:23-0:30",
+      "visible_subjects": "Cadbury Dairy Milk Family Pack end slate against Cadbury Purple background.",
+      "action_frozen_at_best_frame": "Centered packshot floating forward with sharp, pristine typography and campaign hashtags.",
+      "emotional_beat": "Brand memorability, clear call to action, and lasting harmonic resolution.",
+      "shot_size": "Product Packshot / End Slate",
+      "camera_angle_and_height": "Centered straight-on",
+      "composition": "Cadbury Dairy Milk Family Pack centered with delivery app branding placeholder below.",
+      "lighting": "Studio product lighting with specular highlights on packaging.",
+      "props": "Cadbury Dairy Milk Family Pack, animated typography overlays.",
+      "continuity": "Match brand purple hex code (#501249) and official logo proportions."
+    }
+  ]
+}

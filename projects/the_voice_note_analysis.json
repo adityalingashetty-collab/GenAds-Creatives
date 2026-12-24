@@ -1,0 +1,157 @@
+{
+  "visual_bible": {
+    "global_style": {
+      "genre": "Family Commercial / Slice-of-Life Drama",
+      "realism": "Grounded naturalism with a warm, comforting commercial sheen",
+      "art_direction": "Rich, tactile suburban Indian domesticity featuring earthy terracotta, brass accents, and vibrant yet warm textiles",
+      "palette": "Earthy brick reds, terracotta, golden afternoon sunlight hues, balanced with accents of deep Cadbury purple and mustard yellow",
+      "lighting_philosophy": "Golden-hour motivated natural lighting with soft rim lighting on characters and warm, inviting practical fills to create emotional intimacy",
+      "texture": "Rough brick, woven cotton, polished wood, smooth glossy milk chocolate, crinkled metallic purple foil",
+      "contrast": "Medium-low contrast to maintain a soft, gentle, and forgiving visual emotional tone",
+      "lens_language": "Anamorphic or spherical primes (35mm, 50mm, 85mm) with shallow depth of field to isolate characters and elevate emotional vulnerability",
+      "framing_rules": "Eye-level close-ups and medium shots prioritizing facial expressions and hand interactions; deliberate rack focus during product reveals",
+      "aspect_ratio": "2.39:1 widescreen for cinematic scope within a cozy domestic interior",
+      "continuity": "Maintain consistent afternoon golden sun vector from screen left to right across all courtyard shots"
+    },
+    "characters": [
+      {
+        "name": "Sunita",
+        "script_facts": "Age 48, middle-aged mother, lives in a small town, tries hard to connect with her future daughter-in-law, younger sister is Radha",
+        "assumptions": "Warm, expressive features, slight laugh lines around eyes, friendly and endearing demeanor",
+        "age": 48,
+        "face_shape": "Soft oval",
+        "facial_proportions": "Balanced, expressive brow and mouth movements",
+        "skin_tone_texture": "Warm medium brown, natural mature skin with subtle texture",
+        "eyes": "Expressive dark brown, wide with earnestness when nervous",
+        "brows": "Active, communicative arches",
+        "nose": "Straight, medium width",
+        "lips": "Full, capable of warm expressive smiles",
+        "hair": "Salt-and-pepper dark hair tied back in a neat, casual low bun",
+        "body_build": "Comfortable, soft-curved maternal build",
+        "wardrobe": "Traditional Indian cotton saree in warm earthy tones",
+        "accessories": "Simple gold daily-wear bangles, small jhumka earrings",
+        "posture": "Leaning forward intently when recording, slumping slightly in self-doubt",
+        "gesture_vocabulary": "Expressive hand movements while searching for English words, hiding face in embarrassment",
+        "emotional_baseline": "Anxious to please, deeply affectionate, self-deprecatingly humorous",
+        "identity_anchors": "The earnest thumb hovering over the phone screen, expressive mobile eyebrows"
+      },
+      {
+        "name": "Radha",
+        "script_facts": "Age 42, Sunita's younger sister",
+        "assumptions": "Composed, observant, empathetic, playful sense of humor",
+        "age": 42,
+        "face_shape": "Soft round-oval",
+        "facial_proportions": "Calm, symmetrical features",
+        "skin_tone_texture": "Warm medium brown, smooth natural texture",
+        "eyes": "Warm, knowing dark brown eyes that smile easily",
+        "brows": "Softly arched",
+        "nose": "Gentle slope",
+        "lips": "Natural, subtle pink tint",
+        "hair": "Dark brown hair with soft waves, half-tied",
+        "body_build": "Relaxed, healthy stature",
+        "wardrobe": "Comfortable mustard yellow knit cardigan layered over a simple kurta",
+        "accessories": "Minimal silver ring, small stud earrings",
+        "posture": "Relaxed, grounded seating posture while working",
+        "gesture_vocabulary": "Methodical tasks like peeling apples, pulling chocolate from pocket with casual precision",
+        "emotional_baseline": "Calm, reassuring, anchored",
+        "identity_anchors": "The mustard yellow cardigan pocketing the Cadbury bar"
+      }
+    ],
+    "environments": [
+      {
+        "name": "Sunita's Courtyard",
+        "architecture": "Traditional suburban Indian home with open courtyard, terracotta tiled floor, and weathered wooden pillars",
+        "geography_layout": "Central outdoor living space bathed in afternoon sun, flanked by potted green plants",
+        "materials": "Terracotta, aged wood, wrought iron",
+        "furniture": "Aged dark-wood hanging garden swing with soft cotton cushions",
+        "props": "Smartphone, stainless steel fruit bowl, paring knife, half-peeled apples",
+        "background_details": "Soft-focus flowering plants, warm sunlight filtering through overhead lattice",
+        "time_of_day": "Late afternoon (Golden Hour)",
+        "weather": "Clear, bright, warm",
+        "lighting": "Natural golden sunlight creating warm rim light on hair and clothing, soft bounce fill",
+        "spatial_continuity": "Consistent sun angle from screen left, maintaining spatial orientation between Sunita on the swing and Radha seated beside her"
+      }
+    ],
+    "products": [
+      {
+        "name": "Cadbury Dairy Milk Bar",
+        "packaging_geometry": "Rectangular block bar wrapped in signature purple foil and outer paper sleeve",
+        "colours": "Cadbury Royal Purple, gold metallic typography",
+        "material": "Metallic foil wrapping over segmented milk chocolate blocks",
+        "logo_placement": "Centrally embossed and printed Cadbury wordmark on the wrapper and chocolate squares",
+        "scale": "Standard consumer bar size fitting comfortably into a cardigan pocket and adult hands",
+        "unknowns": "Exact limited-edition wrapper artwork variants not specified in script"
+      }
+    ],
+    "continuity_rules": [
+      "Sunita's phone position and thumb placement on the screen must match across cuts in Scene 1 and Scene 4.",
+      "Radha's apple peeling activity and knife placement must match seamlessly in Scene 2 and Scene 3.",
+      "Lighting must maintain a consistent warm golden-hour glow across all courtyard scenes."
+    ],
+    "assumptions_to_review": [
+      "Assuming the courtyard is located in a comfortable suburban Indian residence.",
+      "Assuming Radha wears a mustard yellow cardigan as suggested in production notes."
+    ],
+    "open_questions": [
+      "Is the smartphone model required to be a specific brand, or is a generic modern smartphone acceptable?"
+    ]
+  },
+  "scene_analysis": [
+    {
+      "scene_identifier": "Scene 1",
+      "timecode": "0:00-0:06",
+      "duration_seconds": 6,
+      "visible_subjects": "Sunita (48)",
+      "action_frozen_at_best_frame": "Sunita hovering her thumb nervously over the phone screen with an exaggerated, concentrated expression.",
+      "emotional_beat": "Comedic high-earnestness and nervous anticipation.",
+      "shot_size": "Medium close-up",
+      "camera_angle": "Eye level",
+      "composition": "Sunita framed centrally-right, shallow depth of field with the cozy courtyard blurred softly behind her.",
+      "lighting": "Warm afternoon sunlight rim-lighting her hair, soft fill on face.",
+      "props": "Smartphone, wooden swing, soft cushions",
+      "continuity_elements": "Thumb positioned directly over the voice note record icon."
+    },
+    {
+      "scene_identifier": "Scene 2",
+      "timecode": "0:06-0:13",
+      "duration_seconds": 7,
+      "visible_subjects": "Sunita and Radha",
+      "action_frozen_at_best_frame": "Sunita burying her face in her hand, smiling sheepishly while looking at Radha.",
+      "emotional_beat": "Self-conscious realization and gentle vulnerability.",
+      "shot_size": "Two-shot moving to tight close-up on Sunita",
+      "camera_angle": "Eye level",
+      "composition": "Two-shot reframing into a tight emotional close-up of Sunita's bashful smile.",
+      "lighting": "Warm, ambient golden hour side-light.",
+      "props": "Smartphone (screen dark after deletion), stainless steel fruit bowl, apple, knife",
+      "continuity_elements": "Radha holding the knife and apple from the previous action."
+    },
+    {
+      "scene_identifier": "Scene 3",
+      "timecode": "0:13-0:22",
+      "duration_seconds": 9,
+      "visible_subjects": "Radha's hands, Cadbury Dairy Milk bar, Radha's face",
+      "action_frozen_at_best_frame": "Macro shot of the Cadbury bar snapping cleanly in half with rich milk texture visible.",
+      "emotional_beat": "Reassurance, comfort, and sweet unspoken understanding.",
+      "shot_size": "Macro insert to close-up on Radha's eyes",
+      "camera_angle": "High angle macro transitioning to eye level",
+      "composition": "Tight focus on chocolate break, racking focus up to Radha's reassuring smile.",
+      "lighting": "Crisp natural light highlighting the glossy texture of the snapped chocolate.",
+      "props": "Cadbury Dairy Milk bar, purple foil wrapper",
+      "continuity_elements": "Mustard cardigan sleeve visible as Radha holds out the chocolate."
+    },
+    {
+      "scene_identifier": "Scene 4",
+      "timecode": "0:22-0:30",
+      "duration_seconds": 8,
+      "visible_subjects": "Sunita, Radha, Cadbury product packshot",
+      "action_frozen_at_best_frame": "Both sisters laughing warmly together on the swing before dissolving to the royal purple packshot.",
+      "emotional_beat": "Joyful resolution, emotional connection, and brand satisfaction.",
+      "shot_size": "Wide two-shot dissolving to product packshot",
+      "camera_angle": "Eye level",
+      "composition": "Symmetric wide two-shot capturing both sisters' body language, transitioning smoothly to centered product render.",
+      "lighting": "Warm golden hour illumination on characters; polished studio lighting on product render.",
+      "props": "Cadbury Dairy Milk bar, smartphone, swing",
+      "continuity_elements": "Sisters' wardrobe and courtyard environment remain perfectly consistent."
+    }
+  ]
+}

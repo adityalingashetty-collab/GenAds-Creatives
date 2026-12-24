@@ -1,0 +1,197 @@
+{
+  "visual_bible": {
+    "global_style": {
+      "genre": "Commercial cinema / Lifestyle advertising",
+      "realism": "High photorealism with naturalistic office environment styling",
+      "art_direction": "Contemporary, warm, minimalist creative agency aesthetic with natural wood elements, glass panels, and abundant organic light",
+      "palette": "Rich chocolates, deep browns, warm amber golden-hour sunlight, mustard yellow, and crisp whites",
+      "lighting_philosophy": "Warm golden hour natural daylight keying from large office windows, balanced with soft interior practical lamps and controlled directional spotlights for product close-ups",
+      "texture": "Clean glass, matte wood grain, soft fabric textures in apparel, glossy chocolate snap surfaces, paper tactile qualities",
+      "contrast": "Medium-low contrast for emotional warmth, localized high contrast highlights on product packaging and metallic foils",
+      "lens_language": "Anamorphic or full-frame spherical prime lenses (Cooke S7/i) giving smooth, organic roll-off and pleasing bokeh",
+      "framing_rules": "Rule of thirds for character placements, extreme close-ups for sensory product beats, locked-off hero packshots with clear negative space",
+      "aspect_ratio": "9:16 vertical video format (1080x1920)",
+      "continuity_rules": [
+        "Maintain consistent daylight angle from left to right across all cuts",
+        "Keep the 150g Amul Dark Chocolate carton and 40g wrapper packaging strictly aligned with reference assets (deep brown base, orange bold typography, 55% badge)",
+        "Character wardrobe and hair remain immaculate throughout"
+      ]
+    },
+    "characters": [
+      {
+        "name": "Protagonist (Graphic Designer)",
+        "script_facts": [
+          "Young female graphic designer",
+          "Wears a mustard-yellow smart-casual blazer over a white tee",
+          "Expressive, earnest, prone to endearing nervous fumbling during creative pitches"
+        ],
+        "assumptions": [
+          "Age: Mid-to-late 20s",
+          "Face shape: Soft oval",
+          "Skin tone/texture: Warm olive complexion with natural matte finish",
+          "Eyes: Expressive dark brown",
+          "Hair: Shoulder-length dark brown hair styled in neat loose waves"
+        ],
+        "identity_anchors": "Mustard-yellow blazer, expressive hand gestures, tablet device"
+      },
+      {
+        "name": "Supportive Colleague 1",
+        "script_facts": [
+          "Colleague sitting in the modern meeting room",
+          "Wears minimalist contemporary office attire",
+          "Empathetic, reassuring, offers the chocolate bar"
+        ],
+        "assumptions": [
+          "Age: Late 20s",
+          "Gender: Male or female (gender-neutral presentation)",
+          "Wardrobe: Charcoal minimalist crewneck sweater over button-down"
+        ],
+        "identity_anchors": "Calm demeanor, holding Amul Dark Chocolate packaging"
+      },
+      {
+        "name": "Supportive Colleague 2",
+        "script_facts": [
+          "Second colleague in the modern meeting room",
+          "Wears minimalist contemporary office attire",
+          "Attentive, laughs supportively during the resolution"
+        ],
+        "assumptions": [
+          "Age: Early 30s",
+          "Wardrobe: Tailored navy blazer with open collar shirt"
+        ],
+        "identity_anchors": "Encouraging smiles, engaged posture"
+      }
+    ],
+    "environments": [
+      {
+        "name": "Modern Creative Agency Boardroom",
+        "script_facts": [
+          "Modern glass-walled meeting room",
+          "Warm wooden collaborative tables",
+          "Whiteboards filled with sketches",
+          "Sleek laptop and tablet props"
+        ],
+        "assumptions": [
+          "Layout: Open-plan corner office with expansive floor-to-ceiling windows",
+          "Time of day: Late afternoon golden hour",
+          "Lighting: Natural warm sunlight streaming across the table, soft interior practicals"
+        ]
+      }
+    ],
+    "products": [
+      {
+        "name": "Amul Dark Chocolate (150g Carton & 40g Wrapper)",
+        "script_facts": [
+          "Deep brown packaging base",
+          "Prominent orange block text 'DARK CHOCOLATE'",
+          "Classic Amul logo at top",
+          "'55% Rich In Cocoa' badge visible",
+          "Smooth texture, clean snap, rich cocoa appearance"
+        ],
+        "assumptions": [
+          "Packaging geometry matches exact reference PNG files provided in brand assets"
+        ]
+      }
+    ],
+    "continuity_rules": [
+      "Consistent window daylight angle from left to right",
+      "Exact packaging match for Amul Dark Chocolate across all scenes",
+      "Wardrobe and grooming stay pristine"
+    ],
+    "assumptions_to_review": [
+      "Exact casting age brackets for supporting colleagues",
+      "Specific interior props on the boardroom table beyond the laptop and tablet"
+    ],
+    "open_questions": [
+      "Should the agency logo or branding appear subtly on the glass whiteboard in Scene 1?"
+    ]
+  },
+  "scene_analysis": [
+    {
+      "scene": 1,
+      "timecode": "0:00-0:08",
+      "duration_seconds": 8,
+      "director_intent": "Establish the protagonist's endearing nervousness during a high-stakes creative presentation.",
+      "setting_and_blocking": "Bright modern agency boardroom. Protagonist stands by a glass whiteboard, hands slightly fidgeting with a stylus, while two colleagues sit attentively listening.",
+      "shot_sequence": [
+        {
+          "shot": 1,
+          "timecode": "0:00-0:04",
+          "duration_seconds": 4,
+          "shot_size": "Medium shot",
+          "camera_angle": "Eye level, straight on",
+          "composition": "Protagonist centered against blurred whiteboard background",
+          "lighting": "Warm window light key from camera left, natural ambient fill",
+          "action": "Protagonist stumbles on her pitch, smiles nervously, and gestures with her hands."
+        },
+        {
+          "shot": 2,
+          "timecode": "0:04-0:08",
+          "duration_seconds": 4,
+          "shot_size": "Over-the-shoulder medium close-up",
+          "camera_angle": "Slightly low angle, eye level",
+          "composition": "Colleague framed in foreground, protagonist smiling shyly across the table",
+          "lighting": "Soft warm practical lamp fill",
+          "action": "Colleague nods understandingly, offering a reassuring supportive smile."
+        }
+      ],
+      "dialogue": "So... um, basically, the design is like... a flying triangle of happiness? / Hey, your passion is completely right. Honestly? That's the best kind of bold.",
+      "audio": "Subtle office chatter murmur in background, soft squeak of whiteboard marker. Acoustic guitar melody.",
+      "emotional_beat": "Vulnerable nervous tension transitioning to peer empathy."
+    },
+    {
+      "scene": 2,
+      "timecode": "0:08-0:18",
+      "duration_seconds": 10,
+      "director_intent": "Highlight the tactile, satisfying chocolate experience and empathetic peer support.",
+      "setting_and_blocking": "Close-up on the wooden meeting table. The colleague places a 150g Amul Dark Chocolate carton and breaks off a rich piece from the 40g wrapper.",
+      "shot_sequence": [
+        {
+          "shot": 1,
+          "timecode": "0:08-0:18",
+          "duration_seconds": 10,
+          "shot_size": "Extreme close-up macro",
+          "camera_angle": "Top-down 45-degree angle",
+          "composition": "Amul Dark Chocolate 150g carton and 40g wrapper centered, clear view of 'DARK CHOCOLATE' orange text and '55% Rich In Cocoa' seal",
+          "lighting": "Warm directional spotlight highlighting glossy dark chocolate texture",
+          "action": "A hand cleanly snaps a piece of Amul Dark Chocolate, revealing smooth texture and rich cocoa color."
+        }
+      ],
+      "dialogue": "Made with quality cocoa and rich milk ingredients, for a smooth, indulgent taste that rewards every genuine effort.",
+      "audio": "Satisfying crisp snap of chocolate, soft rustle of wrapper. Acoustic strings swell warmly.",
+      "emotional_beat": "Sensory satisfaction and comforting reassurance."
+    },
+    {
+      "scene": 3,
+      "timecode": "0:18-0:30",
+      "duration_seconds": 12,
+      "director_intent": "Deliver the uplifting emotional resolution, brand messaging, and clear call to action.",
+      "setting_and_blocking": "Meeting room table where all three colleagues share a laugh, holding pieces of Amul Dark Chocolate.",
+      "shot_sequence": [
+        {
+          "shot": 1,
+          "timecode": "0:18-0:25",
+          "duration_seconds": 7,
+          "shot_size": "Medium group shot",
+          "camera_angle": "Eye level, straight on",
+          "composition": "Three colleagues grouped naturally around meeting table",
+          "lighting": "Warm ambient interior daylight",
+          "action": "Protagonist smiles brightly, biting into Amul Dark Chocolate as colleagues laugh and applaud."
+        },
+        {
+          "shot": 2,
+          "timecode": "0:25-0:30",
+          "duration_seconds": 5,
+          "shot_size": "Packshot product hero frame",
+          "camera_angle": "Straight-on eye level",
+          "composition": "Amul Dark Chocolate 150g carton and 40g wrapper displayed side-by-side against a warm dark brown textured background",
+          "lighting": "Clean commercial hero lighting",
+          "action": "Subtle shimmering highlight sweeps across the Amul logo and orange text."
+        }
+      ],
+      "dialogue": "Okay... that actually makes the pitch ten times better. / Unwrap Happiness with Amul Chocolate!",
+      "audio": "Soft happy chatter, gentle acoustic guitar chord sustain resolving into signature Amul brand harmonic mnemonic ending.",
+      "emotional_beat": "Triumphant connection, shared joy, and brand memorability."
+    }
+  ]
+}

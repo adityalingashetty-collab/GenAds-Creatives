@@ -1,0 +1,72 @@
+{
+  "title": "The Voice Note",
+  "creative_angle": "The endearing vulnerability of bridging generational and cultural gaps through clumsy modern phrasing, redeemed by heartfelt affection.",
+  "logline": "A small-town mother gets hilariously tongue-tied while trying to record an English birthday greeting for her future daughter-in-law, until her sister reminds her with a piece of Cadbury Dairy Milk that real warmth needs no translation.",
+  "duration_seconds": 30,
+  "target_audience": "Broad Indian family audience, especially suburban homemakers and intergenerational families navigating evolving cultural dynamics.",
+  "single_minded_proposition": "Sweetness is not found in perfect words, but in the honest warmth of trying.",
+  "opening_hook": {
+    "visual": "A middle-aged mother nervously hovers her thumb over a messaging app's voice recording icon, whispering and clearing her throat with theatrical seriousness.",
+    "audio_or_dialogue": "SUNITA (whispering intensely): 'Okay... sound confident... One, two, three...'",
+    "on_screen_text": ""
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "timecode": "0:00-0:06",
+      "duration_seconds": 6,
+      "visual_action": "Sunita (48) sits on a sunny courtyard swing, pressing the mic button on her phone. She attempts an exaggerated English accent with high earnestness, using expressive hand gestures.",
+      "camera_and_composition": "Medium close-up at eye level, warm afternoon sunlight rim-lighting her hair. Shallow depth of field keeping the cozy traditional courtyard soft behind her.",
+      "dialogue_or_voiceover": "SUNITA: 'Happy, happy birth-date, Ria beta! Today you full chill... do party and enjoy your... aesthetic... vibe...'",
+      "on_screen_text": "",
+      "sound_design": "Warm domestic ambiance—distant sparrow chirps and the soft creak of the wooden swing.",
+      "transition": "Cut",
+      "story_purpose": "Establish the protagonist's endearing struggle to connect across a modern cultural gap with authentic affection."
+    },
+    {
+      "scene": 2,
+      "timecode": "0:06-0:13",
+      "duration_seconds": 7,
+      "visual_action": "Sunita halts abruptly, releases the mic button, and sighs in self-conscious despair. She buries her face in one hand and turns to her younger sister, Radha (42), who is peeling apples beside her.",
+      "camera_and_composition": "Two-shot moving to a tight close-up on Sunita's bashful, sheepish smile. Captures Radha's amused, fond reaction.",
+      "dialogue_or_voiceover": "SUNITA (groaning softly, laughing): 'Aesthetic vibe? Radha, main kitni ajeeb sound kar rahi hoon na? She speaks such posh English...'",
+      "on_screen_text": "",
+      "sound_design": "Soft digital swoosh of the deleted voice note, followed by Radha's gentle chuckle.",
+      "transition": "Cut",
+      "story_purpose": "Create the relatable moment of self-doubt and vulnerability that calls for reassurance."
+    },
+    {
+      "scene": 3,
+      "timecode": "0:13-0:22",
+      "duration_seconds": 9,
+      "visual_action": "Radha sets her knife down, reaches into her cardigan pocket, and pulls out a Cadbury Dairy Milk bar. She peels back the iconic purple foil and cleanly snaps off a chunky piece, holding it out to Sunita with an affectionate look.",
+      "camera_and_composition": "Crisp macro insert of the Cadbury bar snapping cleanly in warm natural light, racking focus to Radha's comforting, smiling eyes.",
+      "dialogue_or_voiceover": "RADHA: 'Didi, dimaag se bolengi toh words dhoondengi. Dil se boliye... sweetness grammar mein thodi hoti hai.'",
+      "on_screen_text": "",
+      "sound_design": "Distinct, satisfying tactile snap of rich milk chocolate; gentle acoustic guitar melody enters.",
+      "transition": "Cut",
+      "story_purpose": "Integrate the chocolate as a catalyst for acceptance and sweet encouragement."
+    },
+    {
+      "scene": 4,
+      "timecode": "0:22-0:30",
+      "duration_seconds": 8,
+      "visual_action": "Sunita accepts the chocolate with a brightened expression, takes a bite, and immediately presses the record button again, speaking naturally in heartfelt Hindi. Final resolve cuts to the Cadbury Dairy Milk packshot on warm royal purple backdrop.",
+      "camera_and_composition": "Wide two-shot of both sisters laughing warmly on the swing, transitioning via soft light wipe to premium 3D product render and tagline.",
+      "dialogue_or_voiceover": "SUNITA (speaking into phone with genuine joy): 'Ria beta, jiyo aur khush raho. Bahut saara pyaar!'\nFEMALE VO: 'Kuch achha ho jaaye, kuch meetha ho jaaye.'",
+      "on_screen_text": "Kuch achha ho jaaye, kuch meetha ho jaaye.",
+      "sound_design": "Warm orchestral swell blending smoothly into the signature Cadbury four-note sonic mnemonic.",
+      "transition": "Dissolve",
+      "story_purpose": "Deliver emotional resolution, brand payoff, and high-recall brand closure."
+    }
+  ],
+  "product_integration": "A Cadbury Dairy Milk bar is pulled from a cozy cardigan pocket, cleanly snapped in two, and shared as an emotional token that dispels insecurity and encourages natural connection.",
+  "brand_messaging": "Cadbury Dairy Milk celebrates honest efforts of love over artificial perfection, turning awkward moments into sweet bonds.",
+  "call_to_action": "Kuch achha ho jaaye, kuch meetha ho jaaye.",
+  "creative_rationale": "Leverages the universal anxiety older family members feel when trying to match the linguistic style of the younger generation. By transforming this gentle awkwardness into an act of maternal sweetness, Cadbury reinforces its equity as the ultimate symbol of emotional sincerity.",
+  "production_notes": [
+    "Cast authentic regional actors capable of natural comic timing without turning the delivery into parody.",
+    "Color palette must focus on rich Cadbury purple, mustard yellow knitwear, and earthy brick tones of a traditional Indian courtyard.",
+    "Ensure the chocolate snap is clean, crisp, and lit with golden-hour warmth."
+  ]
+}
